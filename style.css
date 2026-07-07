@@ -1,0 +1,118 @@
+.Parent{
+    display: grid;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(12, 1fr);
+    
+}
+.child1{
+    grid-column: 1/13;
+    background-color: red;
+}
+.child2{
+    grid-column: 1/6;
+    background-color:crimson;
+}
+.child3{
+    grid-column: 6/13;
+    background-color:deeppink;
+}
+.child4{
+    grid-column: 1/5;
+    background-color:goldenrod
+}
+.child5{
+    grid-column: 5/9;
+    background-color:black;
+}
+.child6{
+    grid-column: 9/13;
+    background-color:darkcyan;
+}
+.child7{
+    grid-column: 1/4;
+    background-color:brown;
+}
+.child8{
+    grid-column: 4/7;
+    background-color:aqua;
+}
+.child9{
+    grid-column: 7/10;
+    background-color: rgb(163, 147, 147);
+}
+.child10{
+    grid-column: 10/13;
+    background-color: rgb(175, 196, 142);
+}
+.child11{
+    grid-column: 1/3;
+    background-color: rgb(11, 117, 136);
+}
+.child12{
+    grid-column: 3/5;
+    background-color: rgb(201, 109, 230);
+}
+.child13{
+    grid-column: 5/7;
+    background-color: rgb(84, 16, 148);
+}
+.child14{
+    grid-column: 7/9;
+    background-color: rgb(10, 119, 73);
+}
+.child15{
+    grid-column: 9/11;
+    background-color: rgba(23, 127, 134, 0.322);
+}
+.child16{
+    grid-column: 11/13;
+    background-color: rgba(19, 163, 43, 0.288);
+}
+.child17{
+    
+    background-color: rgba(219, 202, 43, 0.575);
+}
+.child18{
+    
+    background-color: rgb(214, 133, 56);
+}
+.child19{
+   
+    background-color: rgb(72, 228, 40);
+}
+.child20{
+   
+    background-color: rgb(150, 13, 143);
+}
+.child21{
+    
+    background-color: rgb(238, 151, 191);
+}
+.child22{
+   
+    background-color: rgb(95, 5, 24);
+}
+.child23{
+    
+    background-color: rgb(38, 218, 164);
+}
+.child24{
+   
+    background-color: rgb(31, 168, 42);
+}
+.child25{
+
+    background-color: rgb(69, 172, 241);
+}
+.child26{
+    
+    background-color: rgb(34, 25, 25);
+}
+.child27{
+    
+    background-color: rgb(172, 50, 135);
+}
+.child28{
+   
+    background-color: rgb(19, 18, 122);
+}
